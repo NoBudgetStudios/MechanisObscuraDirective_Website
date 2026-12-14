@@ -3,12 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <title>Mechanis Obscura</title>
+  <link rel="stylesheet" href="../css/mo_theme.css">
   <link rel="stylesheet" href="../css/ganeralStyle.css">
 </head>
 
-<body>
-  <div class="text-block">
-    <h1 class="text-title">Main Menu</h1>
+<body class="mo-ui">
+  <header class="mo-topbar" aria-hidden="true">
+    <div class="mo-brand"><span class="mo-sigil"></span>MECHANIS OBSCURA</div>
+    <div class="mo-channel"><span>Channel<b>Secure</b></span><span>Cipher<b>AES-256-GCM</b></span><span class="mo-session">Session <b>----</b></span></div>
+    <div class="mo-status"><span class="mo-dot"></span>Encrypted<span class="mo-clock">--:--:-- UTC</span></div>
+  </header>
+
+  <div class="text-block" data-label="Archive // Draft">
+    <h1 class="text-title" data-decrypt>Main Menu</h1>
     <div class="text">
       <p class="highlight">
         PLAYER CONSENT AGREEMENT<br><br>
@@ -35,6 +42,12 @@
     <button onclick="timedRedirection(0, '../html/initiation.html')">I Accept</button>
     -->
   </div>
+  <a class="mo-curious" href="https://store.steampowered.com/app/4018410/Mechanis_Obscura/" target="_blank" rel="noopener" aria-label="Curious? View Mechanis Obscura on Steam">
+    <svg class="mo-curious-eye" viewBox="0 0 24 24" aria-hidden="true"><path d="M1.5 12S5.5 4.5 12 4.5 22.5 12 22.5 12 18.5 19.5 12 19.5 1.5 12 1.5 12Z"/><circle cx="12" cy="12" r="4.2"/><circle class="pupil" cx="12" cy="12" r="1.8"/></svg>
+    <span class="mo-curious-label">Curious?</span>
+    <span class="mo-curious-arrow" aria-hidden="true">&#8599;</span>
+  </a>
+  <script src="../js/moInterface.js"></script>
 </body>
 
 

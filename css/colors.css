@@ -1,43 +1,12 @@
-/* === Global Styles === */
-body {
-  margin: 0;
-  padding: 0;
-  color: #ffffff;
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: url('../Images/MOD_Logo_Animated_Raw.gif') no-repeat center center fixed;
-  background-size: cover;
-}
-
-/* === Text Section === */
-.text-block {
-  font-family: 'PT Mono', monospace;
-  max-width: 800px;
-  padding: 40px;
-  line-height: 1.6;
-  background-color: rgba(0, 0, 0, 0.7);
-  backdrop-filter: blur(4px);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-.text-title {
-  font-size: 2em;
-  color: #ffffff;
-  text-align: center;
-}
-
-.text {
-  text-align: left;
-  font-size: 1em;
-  width: 100%;
-}
+/* =====================================================================
+   MECHANIS OBSCURA // COLOR'S BIND
+   Core look lives in mo_theme.css. The colour cells are left untouched
+   (no filters, overlays or opacity) so every hex value stays exact.
+   ===================================================================== */
 
 .text p {
   line-height: 1.2;
+  margin: 0 0 0.85em;
 }
 
 .highlight {
@@ -49,8 +18,14 @@ body {
   grid-template-columns: repeat(3, 30px);
   grid-auto-rows: 30px;
   gap: 1px;
-  margin-top: 30px;
   justify-content: center;
+
+  width: max-content;
+  margin: 34px auto 0;
+  padding: 12px;
+  background: #000;
+  border: 1px solid var(--mo-line-strong);
+  box-shadow: 0 0 30px rgba(var(--mo-accent-rgb), 0.08);
 }
 
 .cell {
